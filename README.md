@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on Linux and Perl <br>👯 I’m looking to collaborate on <br>🤝 I’m looking for help with Perl<br>🌱 I’m currently understanding Server handling <br>⚡ Fun fact : I like learning New thing 
+🔭 I’m currently working on Linux and Perl <br>👯 I’m looking to collaborate on LinkedIn  <br>🌱 I’m currently understanding Server handling <br>⚡ Fun fact : Learning Legacy Languages ( LLL ) 
 
 
 ## 🌐 Socials:
